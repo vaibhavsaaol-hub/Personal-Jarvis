@@ -1,0 +1,85 @@
+{
+  "assistant_name": "Jarvis",
+  "activation_phrase": "hello jarvis",
+  "listen_timeout_seconds": 8,
+  "stt": {
+    "engine": "vosk",
+    "command_engine": "google",
+    "command_fallback_engine": "vosk",
+    "google_language": "en-US",
+    "vosk_model_path": "models/vosk-model-small-en-us-0.15",
+    "sample_rate": 16000
+  },
+  "tts": {
+    "engine": "pyttsx3",
+    "rate": 185,
+    "voice_contains": ""
+  },
+  "paths": {
+    "movies_dirs": [
+      "C:/Users/Public/Videos",
+      "D:/Movies"
+    ],
+    "downloads_dir": "C:/Users/Public/Downloads"
+  },
+  "safety": {
+    "require_confirmation_for_delete": true,
+    "confirm_phrase": "yes delete"
+  },
+  "voice_lock": {
+    "enabled": false,
+    "voiceprint_path": "voiceprints/enrolled.json",
+    "sample_seconds": 2.0,
+    "similarity_threshold": 0.86
+  },
+  "llm_router": {
+    "enabled": true,
+    "engine": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "llama3.2:3b",
+    "timeout_seconds": 6.0
+  },
+  "apps": {
+    "brave": {
+      "cmd": "C:/Program Files/BraveSoftware/Brave-Browser/Application/brave.exe",
+      "aliases": ["browser", "brave browser", "search in browser", "search in brave"]
+    },
+    "youtube music": {
+      "cmd": "https://music.youtube.com/",
+      "aliases": ["yt music", "youtubemusic", "music", "youtube songs"]
+    },
+    "vscode": {
+      "cmd": "code",
+      "aliases": ["vs code", "visual studio code", "code", "editor", "code editor"]
+    },
+    "notepad": "notepad"
+  },
+  "sites": {
+    "youtube": "https://www.youtube.com/",
+    "gmail": "https://mail.google.com/"
+  },
+  "games": {
+    "arc raiders": {
+      "cmd": "C:/Games/ArcRaiders/ArcRaiders.exe",
+      "aliases": ["arc", "raiders", "arcraiders"]
+    }
+  },
+  "games_dirs": [
+    "C:/Users/Public/Desktop",
+    "C:/ProgramData/Microsoft/Windows/Start Menu/Programs"
+  ],
+  "notes_dir": "notes",
+  "screenshots_dir": "",
+  "search_roots": [
+    "C:/Users",
+    "D:/"
+  ],
+  "logging": {
+    "dir": "logs",
+    "unhandled_file": "unhandled_commands.jsonl",
+    "events_file": "events.jsonl",
+    "text_file": "jarvis.log",
+    "console_level": "DEBUG",
+    "file_level": "DEBUG"
+  }
+}

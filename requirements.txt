@@ -1,0 +1,21 @@
+# Core
+pydantic>=2.6
+python-dotenv>=1.0
+requests>=2.31
+
+# System / process
+psutil>=5.9
+
+# Audio / Speech
+sounddevice>=0.4
+vosk>=0.3.45
+SpeechRecognition>=3.10
+pyttsx3>=2.90
+numpy>=1.26
+
+# UI automation / screenshots
+pillow>=10.0
+pyautogui>=0.9.54
+
+# Windows helpers
+pywin32>=306; platform_system=="Windows"
